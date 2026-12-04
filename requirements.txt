@@ -1,1 +1,1 @@
-airboxhq>=0.1
+airboxhq>=0.2
